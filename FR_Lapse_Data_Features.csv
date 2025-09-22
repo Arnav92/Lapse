@@ -1,0 +1,8 @@
+Policy_ID;Year;Lapse Status;PM_TOT;Age;Completed_Contract_Year;GENDER;DISTRIBUTION_CHANNEL;MARITAL_STATUS_AI;OCCUPATION_Class;Region_Classification;Total_amount_payment;EUR_Ratio;Partial Withdrawals;Scheduled Partial Redemption;
+12345678;2022;0;12345,67;12;12;Male;AF;M;Retired or Former Professionals;Rural Area;12345,67;0,12345;12345,67;12345,67;12345,67
+;2023;1;;;;Female;CT;C;Self-Employed and Small Business Owners;Urban Center;;;;;
+;2024;;;;;;AG;V;Agriculture and Manual Labor;Industrial Region;;;;;
+;2025;;;;;;AD;D;High Income;Touristic Region;;;;;
+;;;;;;;MA;U;Unemployed or Inactive;Other;;;;;
+;;;;;;;;S;Public Sector and Civil Service;;;;;;
+;;;;;;;;P;;;;;;;
